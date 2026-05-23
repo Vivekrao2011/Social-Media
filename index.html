@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App - Simple & Sleek</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <header class="sidebar-header">
+                <div class="user-profile">
+                    <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="My Profile" class="avatar">
+                </div>
+                <div class="sidebar-actions">
+                    <button class="icon-btn"><i class="ri-donutchart-fill"></i></button>
+                    <button class="icon-btn"><i class="ri-chat-new-fill"></i></button>
+                    <button class="icon-btn"><i class="ri-more-2-fill"></i></button>
+                </div>
+            </header>
+
+            <div class="search-container">
+                <div class="search-bar">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search or start new chat">
+                </div>
+                <button class="icon-btn"><i class="ri-filter-3-line"></i></button>
+            </div>
+
+            <div class="chat-list" id="chatList">
+                <!-- Chat items will be injected here via JS -->
+            </div>
+        </aside>
+
+        <!-- Main Chat Window -->
+        <main class="chat-window">
+            <header class="chat-header">
+                <div class="chat-header-info" id="chatHeaderInfo">
+                    <img src="https://i.pravatar.cc/150?u=default" alt="Contact" class="avatar" id="activeAvatar">
+                    <div class="contact-details">
+                        <h2 id="activeContactName">Select a chat</h2>
+                        <span class="status" id="activeContactStatus"></span>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="icon-btn"><i class="ri-search-line"></i></button>
+                    <button class="icon-btn"><i class="ri-more-2-fill"></i></button>
+                </div>
+            </header>
+
+            <div class="chat-messages" id="chatMessages">
+                <!-- Messages will be injected here -->
+                <div class="empty-state">
+                    <i class="ri-chat-smile-3-line"></i>
+                    <p>Send and receive messages dynamically.</p>
+                </div>
+            </div>
+
+            <footer class="chat-input-area" id="chatInputArea" style="display: none;">
+                <button class="icon-btn"><i class="ri-emotion-line"></i></button>
+                <button class="icon-btn"><i class="ri-attachment-2"></i></button>
+                <div class="input-wrapper">
+                    <input type="text" id="messageInput" placeholder="Type a message">
+                </div>
+                <button class="icon-btn" id="micBtn"><i class="ri-mic-fill"></i></button>
+                <button class="icon-btn primary" id="sendBtn" style="display: none;"><i
+                        class="ri-send-plane-fill"></i></button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
